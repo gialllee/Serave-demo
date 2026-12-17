@@ -18,3 +18,8 @@ img/stage-s.webp https://backend.composio.dev/api/v3/sl/7XUaP_11wP
 img/stage.webp https://backend.composio.dev/api/v3/sl/fWVPKnpUz5
 img/velours-s.webp https://backend.composio.dev/api/v3/sl/uv1Xng_Q1M
 img/velours.webp https://backend.composio.dev/api/v3/sl/tHNp2Aa_-f
+fonts/CormorantGaramond.ttf https://github.com/google/fonts/raw/main/ofl/cormorantgaramond/CormorantGaramond%5Bwght%5D.ttf
+fonts/CormorantGaramond-Italic.ttf https://github.com/google/fonts/raw/main/ofl/cormorantgaramond/CormorantGaramond-Italic%5Bwght%5D.ttf
+fonts/Manrope.ttf https://github.com/google/fonts/raw/main/ofl/manrope/Manrope%5Bwght%5D.ttf
+fonts/OFL-Cormorant.txt https://github.com/google/fonts/raw/main/ofl/cormorantgaramond/OFL.txt
+fonts/OFL-Manrope.txt https://github.com/google/fonts/raw/main/ofl/manrope/OFL.txt
