@@ -122,7 +122,7 @@ p{margin:.8em 0 0}a{color:inherit}
 .dots i{width:2px;height:34px;background:rgba(244,235,232,.22);border-radius:2px;overflow:hidden;position:relative}
 .dots i b{position:absolute;inset:0;background:var(--ink);transform:scaleY(0);transform-origin:top}
 .nhead{position:absolute;left:var(--pad);top:96px;font-size:14px;color:var(--mute)}
-@media (max-width:820px){.ntxt{grid-template-columns:minmax(0,1fr);bottom:40px}.ndesc{grid-area:2/1;justify-self:start;text-align:left}.chips{justify-content:flex-start}.dots{left:auto;right:16px}.nt h2{font-size:clamp(44px,13vw,64px)}.nt p{font-size:16px}}
+@media (max-width:820px){.layer::after{background:linear-gradient(0deg,rgba(10,5,7,.96) 0%,rgba(10,5,7,.82) 48%,rgba(10,5,7,0) 78%)}.ntxt{grid-template-columns:minmax(0,1fr);bottom:40px}.ndesc{grid-area:2/1;justify-self:start;text-align:left}.chips{justify-content:flex-start}.dots{left:auto;right:16px}.nt h2{font-size:clamp(44px,13vw,64px)}.nt p{font-size:16px}}
 </style>
 <section class='scene' id='notalar' data-scene='notes' aria-label='Nota piramidi'>
   <div class='pin'>
@@ -148,9 +148,9 @@ p{margin:.8em 0 0}a{color:inherit}
 #koleksiyon{height:230vh}
 #stageWrap{position:absolute;inset:0;will-change:clip-path}
 #stageImg{object-position:50% 62%;will-change:transform}
-#stageWrap::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,5,7,.85) 0%,rgba(10,5,7,0) 40%),linear-gradient(180deg,rgba(10,5,7,.7) 0%,rgba(10,5,7,0) 30%)}
+#stageWrap::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,5,7,.85) 0%,rgba(10,5,7,0) 40%),linear-gradient(180deg,rgba(10,5,7,.9) 0%,rgba(10,5,7,.55) 22%,rgba(10,5,7,0) 42%)}
 .stxt{position:absolute;left:var(--pad);right:var(--pad);top:clamp(90px,14vh,140px);display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
-.stxt h2{font-size:clamp(52px,8vw,128px);line-height:.88}
+.stxt h2{font-size:clamp(52px,8vw,128px);line-height:.88;text-shadow:0 4px 40px rgba(10,5,7,.8)}
 .stxt h2 em{font-style:italic;color:var(--rose)}
 .stxt p{max-width:32ch;color:var(--mute);font-size:17px;margin:12px 0 0}
 .shint{position:absolute;left:0;right:0;bottom:34px;text-align:center;font-size:13px;color:var(--mute)}
